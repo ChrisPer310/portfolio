@@ -11,10 +11,15 @@ body {
 
 header {
   width: 35%;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  padding: 3rem;
 }
 
 main {
   flex: 1;
+  padding: 3rem;
 }
 
 nav ul {
@@ -31,23 +36,28 @@ nav a {
 }
 
 footer {
-  font-size: 14px;
+  font-size: .875rem;
   color: #6d4930;
 }
 
 h1 {
   color: #2a2e06;
-  font-size: 48px;
+  font-size: 3rem;
 }
 
 h2 {
   color: #545b1d;
-  font-size: 28px;
+  font-size: 1.75rem;
 }
 
 section {
-  border: 2px solid red;
   padding: 20px;
-  margin: 40px 0;
+  margin: 2.5px 0;
 }
 
+@media (max-width: 600px) {
+  /*applied only when screen is 600px wide or less*/
+  h1 {
+    font-size: 2rem;
+  }
+}
